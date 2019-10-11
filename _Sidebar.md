@@ -1,4 +1,4 @@
-> [Configuration types](#-different-types-of-configuration-options-)
+> [**The 3 configuration types**](#-different-types-of-configuration-options-)
 
 **Configuration options:**
 
