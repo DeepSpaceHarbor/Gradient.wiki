@@ -97,3 +97,5 @@ sidebar:
       title: 'TL;DR 2'
       content: '<a href="https://borche.dev/">Yes, you can use html.</a>'
 ```
+
+### Meta tags / SEO
