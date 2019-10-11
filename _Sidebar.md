@@ -1,0 +1,9 @@
+> [Configuration types](#-different-types-of-configuration-options-)
+
+**Configuration options:**
+
+> [Site title](#site-title)
+
+> [Menu](#menu)
+
+> [Footer](#footer)
