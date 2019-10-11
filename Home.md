@@ -52,7 +52,7 @@ title: ❤️ Welcome to Gradient ❤️
 date: 2018-10-14 23:47:55
 featured_image: images/welcome.jpg
 ---
-This post uses welcome.jpg as featud image.
+This post uses welcome.jpg as featured image.
 ```
 
 #### Featured image via theme config
