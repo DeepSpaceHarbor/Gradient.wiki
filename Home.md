@@ -99,3 +99,6 @@ sidebar:
 ```
 
 ### Meta tags / SEO
+Gradient supports [twitter cards](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/summary.html) and [open graph protocol](https://ogp.me/) in order to provide better experience for social media shares and search engine optimisation.
+
+The mapping for these meta tags can be seen in the [source code](https://github.com/RandomAdversary/Gradient/blob/master/layout/_partial/head.ejs) of the theme.
