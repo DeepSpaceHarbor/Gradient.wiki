@@ -7,3 +7,7 @@
 > [Menu](#menu)
 
 > [Footer](#footer)
+
+> [Featured image](#featured-image)
+
+> [Summary](#summary)
