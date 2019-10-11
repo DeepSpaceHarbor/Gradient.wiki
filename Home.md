@@ -78,3 +78,22 @@ summary: Gradient is clean and modern hexo theme.
 ---
 Welcome to gradient!
 ```
+
+### Sidebar
+The sidebar can be changed in the theme config. It has 2 parts, a twitter widget and unlimited amount of html blocks.
+
+Example:
+```yaml
+sidebar:
+  twitter:
+    enabled: true
+    username: 'hexojs'
+    height: 800
+  tldr: 
+    - block1: 
+      title: 'TL;DR'
+      content: 'Yet another hexo theme.'
+    - block2: 
+      title: 'TL;DR 2'
+      content: '<a href="https://borche.dev/">Yes, you can use html.</a>'
+```
