@@ -11,3 +11,7 @@
 > [Featured image](#featured-image)
 
 > [Summary](#summary)
+
+> [Sidebar](#sidebar)
+
+> [Meta tags / SEO](#meta-tags--seo)
